@@ -1,4 +1,4 @@
-Instalation process depends on your OS. Below you can see instructions for Linux, Windows and Macintosh:
+Installation process depends on your OS. Below you can see instructions for Linux, Windows and Macintosh:
 ### Linux
 1. Choose a theme and download ImageCache.png file
 1. Move it to a `~/.audacity-data/Theme` directory
